@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VIDA EM ORDEM: método prático de 7 dias para organizar sua rotina, tarefas e dinheiro.">
+<title>VIDA EM ORDEM | NEXORA DIGITAL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080e1c;color:#edf4ff;font-family:Arial,sans-serif;line-height:1.65}
+header{padding:22px 7%;border-bottom:1px solid #203b65}
+.brand{font-size:23px;font-weight:800;letter-spacing:3px;color:#55a0ff}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:#9aacca}
+main{max-width:950px;margin:auto;padding:35px 20px}
+.hero,.card{background:#101b30;border:1px solid #203b65;border-radius:18px;padding:28px;margin-bottom:22px}
+.tag{color:#65a9ff;font-weight:bold;font-size:12px;letter-spacing:2px}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.12;margin:15px 0;color:#fff}
+h2{color:#69aaff}
+p{color:#c2d0e5}
+.price{font-size:36px;color:#69aaff;font-weight:bold}
+ul{padding-left:22px;color:#d7e4f6}
+li{margin:9px 0}
+.buy{display:block;text-align:center;text-decoration:none;background:#1769dc;color:white;padding:16px;border-radius:10px;font-weight:bold;margin-top:20px}
+.note{font-size:12px;color:#93a8c5}
+footer{text-align:center;padding:28px 15px;border-top:1px solid #203b65;color:#9aacca}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">NEXORA DIGITAL
+<small>DIGITAL PRODUCTS &amp; SOLUTIONS</small>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="tag">ORGANIZAÇÃO • PLANEJAMENTO • HÁBITOS</div>
+<h1>VIDA EM ORDEM</h1>
+<h2>Sua rotina mais organizada começa com 7 dias.</h2>
+<p>Um método prático para ajudar você a organizar suas tarefas, suas prioridades e seu dinheiro, construindo uma rotina com mais clareza.</p>
+<div class="price">R$ 19,90</div>
+<p class="note">Produto digital em formato e-book PDF.</p>
+<a class="buy" href="#comprar">QUERO CONHECER O E-BOOK</a>
+</section>
+
+<section class="card">
+<h2>O que você vai encontrar</h2>
+<ul>
+<li>Organização mental e definição de prioridades.</li>
+<li>Planejamento de tarefas e rotina semanal.</li>
+<li>Registro e acompanhamento de gastos.</li>
+<li>Rastreador de hábitos.</li>
+<li>Desafio prático de organização em 7 dias.</li>
+<li>20 prompts para utilizar inteligência artificial.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Um passo de cada vez</h2>
+<p>O VIDA EM ORDEM reúne orientações e exercícios para você começar a organizar diferentes áreas do seu dia a dia. Faça as atividades no seu ritmo e acompanhe sua evolução.</p>
+</section>
+
+<section class="card" id="comprar">
+<h2>Comece sua organização</h2>
+<p>Tenha acesso ao e-book VIDA EM ORDEM por:</p>
+<div class="price">R$ 19,90</div>
+<a class="buy" href="LINK_CHECKOUT_KIWIFY" id="checkout">ACESSAR COMPRA</a>
+<p class="note" id="notice">O link de compra será ativado após a publicação do produto na Kiwify.</p>
+</section>
+</main>
+
+<footer>
+<strong>NEXORA DIGITAL</strong><br>
+DIGITAL PRODUCTS &amp; SOLUTIONS<br>
+Criamos. Simplificamos. Transformamos.
+<p class="note">Compromisso com qualidade, utilidade, transparência, simplicidade, respeito ao consumidor, privacidade, segurança e evolução contínua.</p>
+</footer>
+<script>
+const link=document.getElementById("checkout");
+if(link.getAttribute("href")==="LINK_CHECKOUT_KIWIFY"){
+ link.addEventListener("click",e=>{
+  e.preventDefault();
+  alert("O checkout será ativado quando o produto for publicado na Kiwify.");
+ });
+}else{
+ document.getElementById("notice").textContent="Compra protegida pelo checkout da Kiwify.";
+}
+</script>
+</body>
+</html>
